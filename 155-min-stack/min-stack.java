@@ -4,8 +4,8 @@ class MinStack {
     Stack<Integer> minst;
 
     public MinStack() {
-        st = new Stack<>();
-        minst = new Stack<>();
+       st = new Stack<>();
+       minst = new Stack<>();
     }
     
     public void push(int value) {
@@ -13,13 +13,14 @@ class MinStack {
 
         if(minst.isEmpty() || value <= minst.peek() )
         {
-            
             minst.push(value);
         }
+        
     }
     
     public void pop() {
-        if(st.peek().equals(minst.peek()))
+      
+        if(minst.peek().equals(st.peek()))
         {
             minst.pop();
         }
@@ -43,5 +44,3 @@ class MinStack {
  * int param_3 = obj.top();
  * int param_4 = obj.getMin();
  */
-
- 
