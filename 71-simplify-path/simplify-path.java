@@ -1,23 +1,24 @@
 class Solution {
     public String simplifyPath(String path) {
-
         Stack<String> st = new Stack<>();
-        String[] parts = path.split("/");
+        
+        String str[] = path.split("/");
 
-        for(String s : parts)
+        for(String s : str)
         {
             if(s.isEmpty() || s.equals("."))
             {
                 continue;
             }
-
             if(s.equals(".."))
             {
                 if(!st.isEmpty())
                 {
                     st.pop();
                 }
-            }else{
+            }
+            else
+            {
                 st.push(s);
             }
         }
