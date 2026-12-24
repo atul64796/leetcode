@@ -13,8 +13,7 @@ class Solution {
         ListNode dummy = new ListNode(0);
         ListNode temp = dummy;
 
-        int carry = 0;
-        
+        int carry  = 0;
 
         while(l1 != null || l2 != null)
         {
@@ -30,6 +29,7 @@ class Solution {
                 sum += l2.val;
                 l2 = l2.next;
             }
+
             temp.next = new ListNode(sum % 10);
             carry = sum / 10;
             temp = temp.next;
@@ -37,9 +37,13 @@ class Solution {
 
         if(carry > 0)
         {
-            temp.next = new ListNode(carry);
+            temp.next = new ListNode(carry % 10);
+        
         }
-
         return dummy.next;
     }
 }
+
+
+
+ 
