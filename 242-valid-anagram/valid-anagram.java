@@ -21,9 +21,7 @@ class Solution {
             }
             map.put(ch,map.get(ch)-1);
         }
-
-        return true;
-
+     return true;
     }
 }
     
